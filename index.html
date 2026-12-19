@@ -65,6 +65,17 @@
       .animate-float {
         animation: floatSlow 3.5s ease-in-out infinite;
       }
+      @keyframes floatSubtle {
+        0%, 100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-4px);
+        }
+      }
+      .animate-float-subtle {
+        animation: floatSubtle 3s ease-in-out infinite;
+      }
       /* Cute twinkling star animation */
       @keyframes twinkle {
         0%, 100% {
