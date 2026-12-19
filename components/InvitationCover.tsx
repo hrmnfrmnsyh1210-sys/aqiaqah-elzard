@@ -13,10 +13,17 @@ const InvitationCover: React.FC<InvitationCoverProps> = ({
   onOpen,
 }) => {
   return (
-    <div
-      className="fixed inset-0 bg-cover bg-center flex flex-col items-center justify-center p-6 text-center text-white overflow-hidden"
-      style={{ backgroundImage: "url('/hero.png')" }}
-    >
+    <div className="fixed inset-0 flex flex-col items-center justify-center p-6 text-center text-white overflow-hidden">
+      <img
+        src="/hero.jpg"
+        alt=""
+        aria-hidden="true"
+        width={720}
+        height={1280}
+        decoding="async"
+        fetchPriority="high"
+        className="absolute inset-0 w-full h-full object-cover object-center"
+      />
       <div className="absolute inset-0 bg-[#3A5A40]/75 backdrop-blur-sm"></div>
 
       {/* Cute twinkling stars on cover */}

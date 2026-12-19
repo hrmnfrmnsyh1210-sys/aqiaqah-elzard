@@ -3,12 +3,10 @@ import { Expand, X } from "./Icons";
 
 const Gallery: React.FC = () => {
   const images = [
-    "/hero.png",
-    "/hero.png",
-    "/hero.png",
-    "/hero.png",
-    "/hero.png",
-    "/hero.png",
+    "/gallery-1.jpg",
+    "/gallery-2.jpg",
+    "/gallery-3.jpg",
+    "/gallery-4.jpg",
   ];
 
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
@@ -23,17 +21,19 @@ const Gallery: React.FC = () => {
           Potret kebahagiaan kami bersama sang buah hati.
         </p>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-3 gap-4 max-w-3xl mx-auto">
+      <div className="grid grid-cols-2 gap-3 sm:gap-4 max-w-3xl mx-auto">
         {images.map((src, index) => (
           <div
             key={index}
-            className="group overflow-hidden rounded-lg shadow-md aspect-square relative cursor-pointer"
+            className="group overflow-hidden rounded-xl shadow-md aspect-square relative cursor-pointer bg-stone-200"
             onClick={() => setSelectedImage(src)}
           >
             <img
               src={src}
-              alt={`Baby moment ${index + 1}`}
-              className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+              alt={`Momen bahagia ${index + 1}`}
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
             />
             <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
               <Expand className="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

@@ -78,9 +78,13 @@ const Gift: React.FC = () => {
               Scan QRIS
             </h3>
             <img
-              src="/hero.png"
+              src="/hero.jpg"
               alt="QRIS Code"
-              className="mx-auto w-[200px] h-[200px]"
+              width={200}
+              height={200}
+              loading="lazy"
+              decoding="async"
+              className="mx-auto w-[200px] h-[200px] object-cover rounded"
             />
             <p className="text-sm text-slate-500 mt-4">a.n. Budi Setiawan</p>
             <button

@@ -8,10 +8,17 @@ interface ClosingProps {
 
 const Closing: React.FC<ClosingProps> = ({ childName, fatherName, motherName }) => {
   return (
-    <section
-      className="relative py-16 sm:py-24 px-4 sm:px-6 text-center text-white bg-cover bg-center"
-      style={{ backgroundImage: "url('/hero.png')" }}
-    >
+    <section className="relative py-16 sm:py-24 px-4 sm:px-6 text-center text-white overflow-hidden">
+      <img
+        src="/hero.jpg"
+        alt=""
+        aria-hidden="true"
+        width={720}
+        height={1280}
+        loading="lazy"
+        decoding="async"
+        className="absolute inset-0 w-full h-full object-cover object-center"
+      />
       <div className="absolute inset-0 bg-[#3A5A40]/80"></div>
       <div className="relative z-10 max-w-xl mx-auto">
         <p className="mb-6 text-sm sm:text-base text-stone-100 leading-relaxed">

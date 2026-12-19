@@ -105,10 +105,16 @@ const Hero: React.FC<HeroProps> = ({ childName, fatherName, motherName }) => {
   return (
     <section className="relative min-h-[165dvh] text-center text-white">
       {/* Sticky full-screen photo */}
-      <div
-        className="sticky top-0 h-[100dvh] w-full bg-cover bg-center overflow-hidden flex flex-col items-center justify-end"
-        style={{ backgroundImage: "url('/hero.png')" }}
-      >
+      <div className="sticky top-0 h-[100dvh] w-full overflow-hidden flex flex-col items-center justify-end">
+        <img
+          src="/hero.jpg"
+          alt={childName}
+          width={720}
+          height={1280}
+          decoding="async"
+          fetchPriority="high"
+          className="absolute inset-0 w-full h-full object-cover object-center will-change-transform"
+        />
         {/* Subtle dark overlay that deepens smoothly once scrolled */}
         <div
           className={`absolute inset-0 transition-all duration-700 ${

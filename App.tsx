@@ -3,6 +3,7 @@ import InvitationCover from "./components/InvitationCover";
 import Hero from "./components/Hero";
 import InvitationDetails from "./components/InvitationDetails";
 import Countdown from "./components/Countdown";
+import Gallery from "./components/Gallery";
 import Gift from "./components/Gift";
 import Wishes from "./components/Wishes";
 import MusicPlayer from "./components/MusicPlayer";
@@ -80,6 +81,7 @@ const App: React.FC = () => {
               eventTimes={invitationData.eventTimes}
             />
             <Countdown targetDate={invitationData.eventDate} />
+            <Gallery />
             <Gift />
             <Wishes />
             <Closing
