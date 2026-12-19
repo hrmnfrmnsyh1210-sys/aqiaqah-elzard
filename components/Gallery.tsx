@@ -14,12 +14,12 @@ const Gallery: React.FC = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   return (
-    <section className="py-20 px-6 bg-[#FBF9F7] fade-in">
+    <section className="py-14 sm:py-20 px-4 sm:px-6 bg-[#FBF9F7] fade-in">
       <div className="text-center">
-        <h2 className="font-great-vibes text-6xl text-[#3A5A40] mb-4">
+        <h2 className="font-great-vibes text-4xl sm:text-5xl md:text-6xl text-[#3A5A40] mb-4">
           Momen Bahagia
         </h2>
-        <p className="max-w-md mx-auto mb-12 text-slate-500">
+        <p className="max-w-md mx-auto mb-10 sm:mb-12 text-sm sm:text-base text-slate-600">
           Potret kebahagiaan kami bersama sang buah hati.
         </p>
       </div>

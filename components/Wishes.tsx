@@ -56,19 +56,19 @@ const Wishes: React.FC = () => {
   };
 
   return (
-    <section className="py-20 px-6 bg-[#FBF9F7] fade-in">
+    <section className="py-14 sm:py-20 px-4 sm:px-6 bg-[#FBF9F7] fade-in">
       <div className="max-w-2xl mx-auto text-center">
-        <h2 className="font-great-vibes text-6xl text-[#3A5A40] mb-4">
+        <h2 className="font-great-vibes text-4xl sm:text-5xl md:text-6xl text-[#3A5A40] mb-4">
           Ucapan & Doa
         </h2>
-        <p className="mb-12 text-slate-500">
+        <p className="mb-10 sm:mb-12 text-sm sm:text-base text-slate-600">
           Kirimkan ucapan dan doa terbaik Anda untuk putra kami. Kehadiran dan
           doa Anda adalah anugerah terindah.
         </p>
 
         <form
           onSubmit={handleSubmit}
-          className="bg-white rounded-xl shadow-lg p-8 text-left mb-12 border-t-4 border-[#A3B18A]"
+          className="bg-white rounded-xl shadow-lg p-6 sm:p-8 text-left mb-10 sm:mb-12 border-t-4 border-[#A3B18A]"
         >
           <div className="mb-4">
             <label

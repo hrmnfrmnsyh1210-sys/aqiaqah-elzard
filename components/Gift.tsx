@@ -14,17 +14,17 @@ const Gift: React.FC = () => {
   };
 
   return (
-    <section className="py-20 px-6 bg-[#DAD7CD] fade-in">
+    <section className="py-14 sm:py-20 px-4 sm:px-6 bg-[#DAD7CD] fade-in">
       <div className="text-center max-w-2xl mx-auto">
-        <h2 className="font-great-vibes text-6xl text-[#3A5A40] mb-4">
+        <h2 className="font-great-vibes text-4xl sm:text-5xl md:text-6xl text-[#3A5A40] mb-4">
           Angpao Digital
         </h2>
-        <p className="mb-12 text-slate-600">
+        <p className="mb-10 sm:mb-12 text-sm sm:text-base text-slate-700">
           Doa restu Anda adalah hadiah terindah bagi kami. Namun jika Anda ingin
           memberikan tanda kasih, kami dengan senang hati menerimanya sebagai
           bentuk dukungan dan doa untuk putra kami.
         </p>
-        <div className="bg-white rounded-xl shadow-lg p-8 border-t-4 border-[#A3B18A] flex flex-col items-center">
+        <div className="bg-white rounded-xl shadow-lg p-6 sm:p-8 border-t-4 border-[#A3B18A] flex flex-col items-center">
           <GiftIcon className="w-12 h-12 text-[#588157] mb-4" />
           <div className="mb-6">
             <p className="font-bold text-lg mb-1 text-[#344E41]">BCA</p>
