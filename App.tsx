@@ -1,4 +1,4 @@
-import React, { useState, useRef, useCallback } from "react";
+import React, { useState, useRef, useCallback, useMemo } from "react";
 import InvitationCover from "./components/InvitationCover";
 import Hero from "./components/Hero";
 import InvitationDetails from "./components/InvitationDetails";
@@ -13,11 +13,37 @@ const App: React.FC = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const audioRef = useRef<HTMLAudioElement>(null);
 
+  const guestName = useMemo(() => {
+    const params = new URLSearchParams(window.location.search);
+    const queryName = params.get("to") || params.get("nama");
+    const pathSegment = window.location.pathname
+      .replace(/^\/+|\/+$/g, "")
+      .split("/")[0];
+    const hashName = window.location.hash.replace(/^#\/?/, "");
+
+    const rawName =
+      queryName ||
+      (pathSegment && pathSegment !== "index.html" ? pathSegment : "") ||
+      hashName;
+
+    if (!rawName) return "Bapak/Ibu/Saudara/i";
+
+    try {
+      const formatted = decodeURIComponent(rawName)
+        .replace(/[-_+]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      return formatted || "Bapak/Ibu/Saudara/i";
+    } catch {
+      return rawName.trim() || "Bapak/Ibu/Saudara/i";
+    }
+  }, []);
+
   const invitationData = {
     childName: "ELZARD SKY ZULFANI",
     fatherName: "Egi",
     motherName: "Velly",
-    guestName: "Bapak/Ibu/Saudara/i",
+    guestName,
     eventDate: "2026-12-27T08:00:00",
     eventTimes: ["08.00 - 10.00 WIB (Aqiqah)", "13.00 WIB - Selesai"],
     address: "Jl. Purnajaya 1 jalur 2 no.80",
