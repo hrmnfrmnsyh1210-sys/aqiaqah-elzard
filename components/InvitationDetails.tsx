@@ -5,11 +5,12 @@ import { Calendar, Clock, MapPin } from './Icons';
 interface InvitationDetailsProps {
     address: string;
     mapsLink: string;
+    mapsEmbedUrl?: string;
     eventDate: string;
     eventTimes?: string[];
 }
 
-const InvitationDetails: React.FC<InvitationDetailsProps> = ({ address, mapsLink, eventDate, eventTimes }) => {
+const InvitationDetails: React.FC<InvitationDetailsProps> = ({ address, mapsLink, mapsEmbedUrl, eventDate, eventTimes }) => {
     const date = new Date(eventDate);
     const eventDay = date.toLocaleDateString('id-ID', { weekday: 'long' });
     const eventDateFormatted = date.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -52,6 +53,19 @@ const InvitationDetails: React.FC<InvitationDetailsProps> = ({ address, mapsLink
                     <MapPin className="w-10 h-10 text-[#588157]" />
                     <p className="font-semibold text-lg text-[#344E41]">Lokasi</p>
                     <p className="px-4 text-slate-600">{address}</p>
+                    {mapsEmbedUrl && (
+                        <div className="mt-4 w-full overflow-hidden rounded-lg border border-stone-200">
+                            <iframe
+                                src={mapsEmbedUrl}
+                                title="Peta Lokasi"
+                                className="block h-64 w-full sm:h-72"
+                                style={{ border: 0 }}
+                                allowFullScreen
+                                loading="lazy"
+                                referrerPolicy="strict-origin-when-cross-origin"
+                            />
+                        </div>
+                    )}
                     <a
                         href={mapsLink}
                         target="_blank"
