@@ -47,9 +47,9 @@ const App: React.FC = () => {
     eventDate: "2026-12-27T08:00:00",
     eventTimes: ["08.00 - 10.00 WIB (Aqiqah)", "13.00 WIB - Selesai"],
     address: "Jl. Purnajaya 1 jalur 2 no.80",
-    mapsLink: "https://www.google.com/maps/dir/?api=1&destination=0.011328899988562766,109.32327647496419",
+    mapsLink: "https://www.google.com/maps?q=0.01132885180413723,109.32585144042969&z=17&hl=id",
     mapsEmbedUrl:
-      "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3989.8182423505586!2d109.32327647496419!3d0.011328899988562766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMMKwMDAnNDAuOCJOIDEwOcKwMTknMzMuMSJF!5e0!3m2!1sid!2sid!4v1798090586761!5m2!1sid!2sid",
+      "https://www.google.com/maps?q=0.01132885180413723,109.32585144042969&z=17&hl=id&output=embed",
   };
 
   const handleOpenInvitation = useCallback(() => {
